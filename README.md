@@ -2,6 +2,15 @@
 
 This repository accompanies a study of cattle detection, five-landmark pose estimation, and image-plane limb measurements in beef steers. The gait analysis used two frames per steer for 100 steers. Measurement agreement was evaluated in 20 held-out steers.
 
+## Run the trained models
+
+These notebooks load the study checkpoints, run inference on the example images, and save prediction overlays and YOLO-format labels.
+
+| Task | Notebook |
+| --- | --- |
+| Cattle detection | [Open in Colab](https://colab.research.google.com/github/I-DigitAL-platform/beef-cattle-gait-yolo11/blob/main/gait_detection_inference.ipynb) · [View notebook](gait_detection_inference.ipynb) |
+| Five-landmark pose estimation | [Open in Colab](https://colab.research.google.com/github/I-DigitAL-platform/beef-cattle-gait-yolo11/blob/main/gait_pose_inference.ipynb) · [View notebook](gait_pose_inference.ipynb) |
+
 ## Reproduce the analyses
 
 Open a notebook in Colab and run its cells in order. The model evaluation notebook reads the prediction and reference files from this repository. The two gait notebooks include their numeric inputs.
@@ -23,3 +32,4 @@ The full held-out prediction and reference files in the data directory are used 
 ## Authors
 
 Luana Maria Benicio, Cody Ryan Dawson, Mamunur Rahman, Joshua C. McCann, Daniel Shike, and Isabella C. F. S. Condotta
+
