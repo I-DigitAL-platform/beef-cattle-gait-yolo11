@@ -6,7 +6,7 @@ This repository accompanies a study of cattle detection, five-landmark pose esti
 
 [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/I-DigitAL-platform/beef-cattle-gait-yolo11/blob/main/gait_model_evaluation.ipynb)
 
-1. **Open the notebook.** Use the Colab button or [preview the notebook on GitHub](gait_model_evaluation.ipynb). During private review, connect your authorized GitHub account in Colab to open the notebook. The notebook describes how to give its runtime read-only access to the prediction records.
+1. **Open the notebook.** Use the Colab button or [preview the notebook on GitHub](gait_model_evaluation.ipynb). 
 2. **Load the evaluation inputs.** Run the setup and data cells. The notebook retrieves saved predictions, reference annotations, confidence scores, and validation match flags from a fixed repository revision.
 3. **Recalculate detection and pose scores.** Run the detection cell for all 241 held-out images, then the pose cell for all 300 held-out images. Compare the results with the table below.
 
@@ -15,6 +15,8 @@ This repository accompanies a study of cattle detection, five-landmark pose esti
 | Cattle detection | 0.967814 | 0.967898 |
 | Pose model, bounding boxes | 0.988101 | 0.988101 |
 | Pose model, landmarks | 0.994960 | 0.994960 |
+
+**Private review.** If the Colab link returns HTTP 403 and mentions OAuth app restrictions, an organization owner must approve the Google Colab OAuth app for direct opening from GitHub. If your organization permits manual notebook uploads to Colab, open the GitHub preview, download the individual `.ipynb` file, and use **File → Upload notebook** in Colab. The gait measurement and observer agreement notebooks include their numeric inputs. The model evaluation notebook also requires authorized read access to the private prediction archive when it runs.
 
 ## Reproduce the gait measurements and observer comparisons
 
