@@ -16,12 +16,23 @@ This repository accompanies a study of cattle detection, five-landmark pose esti
 | Pose model, bounding boxes | 0.988101 | 0.988101 |
 | Pose model, landmarks | 0.994960 | 0.994960 |
 
-## Image examples and gait measurements
+## Reproduce the gait measurements and observer comparisons
 
-The reviewed image collection includes cattle detection examples, pose examples, and frames used for gait measurements. Redacted detection examples retain the original image dimensions and bounding-box labels. The model scores above use saved predictions from the original held-out images.
+| Step | Notebook | Results |
+| --- | --- | --- |
+| 1. Model evaluation | [Open in Colab](https://colab.research.google.com/github/I-DigitAL-platform/beef-cattle-gait-yolo11/blob/main/gait_model_evaluation.ipynb) | Held-out detection and pose average precision |
+| 2. Gait measurements | [Open in Colab](https://colab.research.google.com/github/I-DigitAL-platform/beef-cattle-gait-yolo11/blob/main/gait_trait_analysis.ipynb) · [View on GitHub](gait_trait_analysis.ipynb) | Image-plane trait summaries for 100 steers and agreement for the depth-screened centimeter estimates |
+| 3. Observer agreement | [Open in Colab](https://colab.research.google.com/github/I-DigitAL-platform/beef-cattle-gait-yolo11/blob/main/gait_observer_agreement.ipynb) · [View on GitHub](gait_observer_agreement.ipynb) | Model–observer and observer–observer comparisons for 20 held-out steers |
 
-The model evaluation notebook covers average precision. Reproducing the gait measurement and observer agreement tables requires the separate trait-analysis inputs and code. Horizontal inter-forehoof separation is reported in pixels for the full analysis and in centimeters for the depth-screened subsets.
+The gait measurement and observer agreement notebooks include the saved numeric inputs needed for their calculations. Run the cells from top to bottom.
+
+## Image examples
+
+![Reviewed examples of cattle detection, redacted detection, pose estimation, and gait measurement frames](gait_image_examples.jpg)
+
+The approved collection has 37 cattle detection images (including 33 redacted examples), 44 pose images, and 198 gait measurement images. Redacted detection examples retain the original dimensions and bounding-box labels. The model scores above use the saved predictions from the full original test sets. [View the approved image collection on Box](https://uofi.app.box.com/file/2669705881571).
 
 ## Authors
 
 Luana Maria Benicio, Cody Ryan Dawson, Mamunur Rahman, Joshua C. McCann, Daniel Shike, and Isabella C. F. S. Condotta
+
