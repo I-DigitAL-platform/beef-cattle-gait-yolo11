@@ -1,0 +1,7 @@
+model,metric,archived,cpu_rerun
+detection,box_map50,0.995,0.995
+detection,box_map50_95,0.967813610345874,0.9678976954985977
+pose,box_map50,0.995,0.995
+pose,box_map50_95,0.988100813698245,0.9881008136982447
+pose,pose_map50,0.995,0.995
+pose,pose_map50_95,0.99496,0.9949600000000001

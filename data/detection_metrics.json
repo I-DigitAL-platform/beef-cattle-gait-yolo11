@@ -1,0 +1,27 @@
+{
+  "task": "detection",
+  "test_images": 241,
+  "predictions": 71527,
+  "batch": 16,
+  "imgsz": 640,
+  "ultralytics": "8.4.102",
+  "torch": "2.9.0+cpu",
+  "coordinate_system": "validator letterboxed image, pixels",
+  "conf": 0.001,
+  "iou": 0.7,
+  "max_det": 300,
+  "thresholds": [
+    0.5,
+    0.550000011920929,
+    0.6000000238418579,
+    0.6499999761581421,
+    0.699999988079071,
+    0.75,
+    0.800000011920929,
+    0.8500000238418579,
+    0.8999999761581421,
+    0.949999988079071
+  ],
+  "box_map50": 0.995,
+  "box_map50_95": 0.9678976954985977
+}
