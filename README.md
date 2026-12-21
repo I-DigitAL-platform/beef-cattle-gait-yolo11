@@ -8,8 +8,8 @@ These notebooks load the study checkpoints, run inference on the example images,
 
 | Task | Notebook |
 | --- | --- |
-| Cattle detection | [Open in Colab](https://colab.research.google.com/github/I-DigitAL-platform/beef-cattle-gait-yolo11/blob/main/gait_detection_inference.ipynb) · [View notebook](gait_detection_inference.ipynb) |
-| Five-landmark pose estimation | [Open in Colab](https://colab.research.google.com/github/I-DigitAL-platform/beef-cattle-gait-yolo11/blob/main/gait_pose_inference.ipynb) · [View notebook](gait_pose_inference.ipynb) |
+| Cattle detection | [Open in Colab](https://colab.research.google.com/github/I-DigitAL-platform/beef-cattle-gait-yolo11/blob/main/notebooks/gait_detection_inference.ipynb) · [View notebook](notebooks/gait_detection_inference.ipynb) |
+| Five-landmark pose estimation | [Open in Colab](https://colab.research.google.com/github/I-DigitAL-platform/beef-cattle-gait-yolo11/blob/main/notebooks/gait_pose_inference.ipynb) · [View notebook](notebooks/gait_pose_inference.ipynb) |
 
 ## Reproduce the analyses
 
@@ -17,9 +17,9 @@ Open a notebook in Colab and run its cells in order. The model evaluation notebo
 
 | Step | Notebook | Analysis |
 | --- | --- | --- |
-| 1. Model evaluation | [Open in Colab](https://colab.research.google.com/github/I-DigitAL-platform/beef-cattle-gait-yolo11/blob/main/gait_model_evaluation.ipynb) · [View notebook](gait_model_evaluation.ipynb) | Detection and pose average precision on 241 and 300 held-out test images, respectively |
-| 2. Gait measurements | [Open in Colab](https://colab.research.google.com/github/I-DigitAL-platform/beef-cattle-gait-yolo11/blob/main/gait_trait_analysis.ipynb) · [View notebook](gait_trait_analysis.ipynb) | Image-plane trait summaries for 100 steers and centimeter estimates for the depth-screened subsets |
-| 3. Observer agreement | [Open in Colab](https://colab.research.google.com/github/I-DigitAL-platform/beef-cattle-gait-yolo11/blob/main/gait_observer_agreement.ipynb) · [View notebook](gait_observer_agreement.ipynb) | Model–observer and observer–observer comparisons for 20 held-out steers |
+| 1. Model evaluation | [Open in Colab](https://colab.research.google.com/github/I-DigitAL-platform/beef-cattle-gait-yolo11/blob/main/notebooks/gait_model_evaluation.ipynb) · [View notebook](notebooks/gait_model_evaluation.ipynb) | Detection and pose average precision on 241 and 300 held-out test images, respectively |
+| 2. Gait measurements | [Open in Colab](https://colab.research.google.com/github/I-DigitAL-platform/beef-cattle-gait-yolo11/blob/main/notebooks/gait_trait_analysis.ipynb) · [View notebook](notebooks/gait_trait_analysis.ipynb) | Image-plane trait summaries for 100 steers and centimeter estimates for the depth-screened subsets |
+| 3. Observer agreement | [Open in Colab](https://colab.research.google.com/github/I-DigitAL-platform/beef-cattle-gait-yolo11/blob/main/notebooks/gait_observer_agreement.ipynb) · [View notebook](notebooks/gait_observer_agreement.ipynb) | Model–observer and observer–observer comparisons for 20 held-out steers |
 
 ## Data and image examples
 
