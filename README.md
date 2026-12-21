@@ -1,16 +1,29 @@
 # YOLO11 pose estimation and image-plane limb geometry in beef cattle
 
-This study evaluated cattle detection, localization of five limb landmarks, and agreement between features calculated from predicted and manually annotated coordinates. The three features were horizontal inter-forehoof separation and two projected angles of the left hind limb. Feature extraction used two selected images per steer for 100 beef steers. Agreement was evaluated on 20 held-out steers.
+This repository accompanies a study of cattle detection, five-landmark pose estimation, and image-plane limb measurements in beef steers. The three measurements were horizontal inter-forehoof separation and two projected angles of the left hind limb. The feature analysis used two selected images per steer for 100 steers. Feature agreement was evaluated in 20 held-out steers.
 
-## Reproducibility materials
+## Held-out test results
 
-The planned release includes evaluation code and settings, the final model checkpoints, de-identified test predictions and reference labels, animal-level splits, and the tables for feature agreement, depth screening, and hyperparameter tuning. Cleared test and feature images will be packaged separately.
+[Download the verified prediction package](gait_test_predictions_verified.zip). It contains one record per test image for all 241 detection images and 300 pose images, including reference annotations, predicted coordinates, confidence scores, and the validator's match flags. It also includes a de-identified split manifest, evaluation settings, and a comparison of archived and rerun scores.
 
-The saved predictions and reference labels support recalculating reported performance measures. Repeating inference requires the corresponding images. Repeating depth extraction requires the synchronized sensor data and camera parameters.
+| Test metric | Archived mAP@50–95 | CPU rerun |
+| --- | ---: | ---: |
+| Cattle detection | 0.967814 | 0.967898 |
+| Pose model, bounding boxes | 0.988101 | 0.988101 |
+| Pose model, landmarks | 0.994960 | 0.994960 |
 
-## Data and code availability
+## Recalculate average precision
 
-The archival DOI and image-access terms will be added when the release is approved. Original recordings and images showing identifiable people are held separately.
+Extract the ZIP and run these commands from the extracted directory's parent. The replay was verified with Python 3.12 and Ultralytics 8.4.102.
+
+```bash
+python -m pip install ultralytics==8.4.102
+cd gait_test_predictions
+python gait_replay_test_ap.py detection_test_predictions_and_references.jsonl
+python gait_replay_test_ap.py pose_test_predictions_and_references.jsonl
+```
+
+The replay computes AP from the saved confidence scores, reference classes, and match flags. The package also includes the export script for rerunning validation with the test images and checkpoints. The package contains no images or source filenames.
 
 ## Authors
 
