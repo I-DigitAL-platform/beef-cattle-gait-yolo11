@@ -41,13 +41,12 @@ The full held-out prediction and reference files in the data directory are used 
 
 ![Examples of cattle detection, pose estimation, and gait measurement frames](gait_image_examples.jpg)
 
+## How to cite
+
+If you use the dataset, annotations, trained models, or code, please cite the specific archived release you used and the [study preprint](https://www.researchsquare.com/article/rs-11117323/v1). The version-specific citation identifies the files used in your work.
+
 ## License and data reuse
 
 The study code, notebook code, and trained YOLO11 checkpoints are distributed under the [GNU Affero General Public License v3.0](LICENSE). The checkpoints build on Ultralytics YOLO11 and retain the upstream license notices.
 
 The cattle images, reference annotations, and image montage are distributed under [CC BY 4.0](data/LICENSE.md). See the data license for attribution guidance. The numeric inputs and evaluation tables are provided for study verification and have no separate reuse license specified here.
-
-## Authors
-
-Luana Maria Benicio, Cody Ryan Dawson, Mamunur Rahman, Joshua C. McCann, Daniel Shike, and Isabella C. F. S. Condotta
-
