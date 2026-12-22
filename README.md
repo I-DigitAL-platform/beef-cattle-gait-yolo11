@@ -23,6 +23,12 @@ Open a notebook in Colab and run its cells in order. The model evaluation notebo
 | 2. Gait measurements | [Open in Colab](https://colab.research.google.com/github/I-DigitAL-platform/beef-cattle-gait-yolo11/blob/main/notebooks/gait_trait_analysis.ipynb) · [View notebook](notebooks/gait_trait_analysis.ipynb) | Image-plane trait summaries for 100 steers and centimeter estimates for the depth-screened subsets |
 | 3. Observer agreement | [Open in Colab](https://colab.research.google.com/github/I-DigitAL-platform/beef-cattle-gait-yolo11/blob/main/notebooks/gait_observer_agreement.ipynb) · [View notebook](notebooks/gait_observer_agreement.ipynb) | Model–observer and observer–observer comparisons for 20 held-out steers |
 
+## Additional pose analyses
+
+The [pose analysis notebook](notebooks/gait_pose_analysis.ipynb) recalculates Table 2 and the paired crop comparison from de-identified inputs. It also presents the archived OKS sensitivity and frozen-checkpoint completeness results. [Open in Colab](https://colab.research.google.com/github/I-DigitAL-platform/beef-cattle-gait-yolo11/blob/main/notebooks/gait_pose_analysis.ipynb).
+
+The [pose audit script](scripts/gait_pose_audit.py) reruns the OKS and completeness checks using the full pose test set and its annotations. Detection mAP@50–95 was 0.9678 in the archived evaluation and 0.9679 in the saved-prediction replay.
+
 ## Data and image examples
 
 The [data directory](data/) contains 37 cattle detection images, 44 pose images, and 198 gait measurement frames. The [image manifest](data/image_manifest.csv) links the images to their study tasks and to the accompanying detection or pose annotations. Background regions were masked in 33 detection images to cover people and signs. The masks preserve image dimensions and cattle bounding-box coordinates.
