@@ -29,6 +29,10 @@ The [pose analysis notebook](notebooks/gait_pose_analysis.ipynb) recalculates Ta
 
 The [pose audit script](scripts/gait_pose_audit.py) reruns the OKS and completeness checks using the full pose test set and its annotations. Detection mAP@50–95 was 0.9678 in the archived evaluation and 0.9679 in the saved-prediction replay.
 
+## Train the models
+
+The [training guide](scripts/TRAINING.md) provides commands for the selected detection and pose configurations and for the full hyperparameter searches. Training requires the original animal-level dataset partitions.
+
 ## Data and image examples
 
 The [data directory](data/) contains 37 cattle detection images, 44 pose images, and 198 gait measurement frames. The [image manifest](data/image_manifest.csv) links the images to their study tasks and to the accompanying detection or pose annotations. Background regions were masked in 33 detection images to cover people and signs. The masks preserve image dimensions and cattle bounding-box coordinates.
