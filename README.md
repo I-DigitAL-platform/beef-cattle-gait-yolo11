@@ -1,5 +1,9 @@
 # YOLO11 pose estimation and image-plane limb geometry in beef cattle
 
+Luana Maria Benicio, Cody Ryan Dawson, Mamunur Rahman, Joshua C. McCann, Daniel Shike, and Isabella C. F. S. Condotta
+
+[Archived release v1.0.0 (Zenodo DOI)](https://doi.org/10.5281/zenodo.25566543)
+
 This repository accompanies a study of cattle detection, five-landmark pose estimation, and image-plane limb measurements in beef steers. The gait analysis used two frames per steer for 100 steers. Measurement agreement was evaluated in 20 held-out steers.
 
 [Read the preprint on Research Square](https://www.researchsquare.com/article/rs-11117323/v1).
